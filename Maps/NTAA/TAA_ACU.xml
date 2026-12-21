@@ -59,11 +59,11 @@
     </Line>
     <Line>
       <!--Rwy04 ASOK4K-->
-      KARNO/TAF VOR/TAVIS/ASOKI
+      ASOKI/TAVIS/TAF VOR/KARNO
     </Line>
     <Line>
       <!--Rwy04 ASOK3V-->
-      ASOKI/TAVIS/MOANA/TAF VOR/OVINI
+      TAVIS/MOANA/TAF VOR/OVINI
     </Line>
     <Line>
       <!--Rwy04 IDUT3V-->
@@ -72,13 +72,13 @@
     <Symbol Type="HollowTriangle">
       <Point>KARNO</Point>
       <Point>OVINI</Point>
-      <Point>ASOKI</Point>
     </Symbol>
     <Symbol Type="Circle">
       <Point>TAF VOR</Point>
     </Symbol>
     <Symbol Type="HollowTriangle">
       <Point>AROBA</Point>
+      <Point>ASOKI</Point>
       <Point>TAVIS</Point>
       <Point>MOANA</Point>
       <Point>IDUTA</Point>
@@ -89,9 +89,9 @@
     </Symbol>
     <Label HasLeader="true">
       <Point>AROBA</Point>
-      <Point>KARNO</Point>
       <Point>ASOKI</Point>
       <Point>IDUTA</Point>
+      <Point>KARNO</Point>
       <Point>OVINI</Point>
     </Label>
   </Map>

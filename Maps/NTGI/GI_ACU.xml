@@ -7,6 +7,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>ARIVA</Point>
       <Point>MIDEM</Point>
       <Point>NISUD</Point>
     </Symbol>
@@ -15,18 +16,16 @@
       <Point>GI401</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>ARIVA</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">ARIVA/GI401/-142618.920-1460424.121</Line>
     <Line Pattern="Solid">MIDEM/GI403/NISUD/ARIVA</Line>
   </Map>
   <Map Type="System2" Name="04 RNP Labels" Priority="1" Center="-14.438589-146.073367" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>ARIVA</Point>
       <Point>MIDEM</Point>
       <Point>NISUD</Point>
       <Point>GI401</Point>
-      <Point>ARIVA</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="22 RNP" Priority="1" Center="-14.432067-146.063350" CustomColourName="ProcArr">
@@ -36,6 +35,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>MINIT</Point>
       <Point>MIDEM</Point>
       <Point>NONAS</Point>
     </Symbol>
@@ -44,18 +44,16 @@
       <Point>GI402</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>MINIT</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">MINIT/GI402/-142555.441-1460348.060</Line>
     <Line Pattern="Solid">MIDEM/GI404/NONAS/MINIT</Line>
   </Map>
   <Map Type="System2" Name="22 RNP Labels" Priority="1" Center="-14.432067-146.063350" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>MINIT</Point>
       <Point>MIDEM</Point>
       <Point>NONAS</Point>
       <Point>GI402</Point>
-      <Point>MINIT</Point>
     </Label>
   </Map>
 </Maps>

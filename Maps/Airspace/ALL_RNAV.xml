@@ -5,11 +5,7 @@
       <Point>OPUNA</Point>
       <Point>RAKIA</Point>
       <Point>TOKEA</Point>
-      <Point>ANGAI</Point>
-      <Point>MOAKE</Point>
-      <Point>MURIA</Point>
       <Point>ADLIS</Point>
-      <Point>PEXIS</Point>
     </Label>
     <!--Fix Symbols-->
     <Symbol Type="HollowTriangle" />
@@ -18,23 +14,16 @@
       <Point>OPUNA</Point>
       <Point>RAKIA</Point>
       <Point>TOKEA</Point>
-      <Point>ANGAI</Point>
-      <Point>MOAKE</Point>
-      <Point>MURIA</Point>
     </Symbol>
     <!--FAF Symbols-->
     <Symbol Type="MalteseCross">
       <Point>ADLIS</Point>
-      <Point>PEXIS</Point>
     </Symbol>
     <!--IF Symbols-->
     <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">OPUNA/ADLIS/-211209.299-1594856.549</Line>
     <Line Pattern="Solid">RAKIA/OPUNA</Line>
     <Line Pattern="Solid">TOKEA/OPUNA</Line>
-    <Line Pattern="Solid">ANGAI/PEXIS/-211209.310-1594743.609</Line>
-    <Line Pattern="Solid">MOAKE/ANGAI</Line>
-    <Line Pattern="Solid">MURIA/ANGAI</Line>
   </Map>
   <Map Type="System2" Name="RNP" Priority="1" Center="-20.000-167.000" CustomColourName="ProcArr">
     <Label HasLeader="true">
@@ -69,15 +58,19 @@
       <Point>LEMAS</Point>
       <Point>BETLI</Point>
       <Point>OLPER</Point>
+      <Point>SEKDA</Point>
       <Point>ELDIL</Point>
       <Point>PILUR</Point>
+      <Point>AVNOX</Point>
       <Point>UPDIG</Point>
       <Point>VIDEB</Point>
+      <Point>ORION</Point>
       <Point>ARIES</Point>
       <Point>VIRGO</Point>
       <Point>POSUS</Point>
       <Point>GUVOS</Point>
       <Point>SUNBA</Point>
+      <Point>EKVUK</Point>
       <Point>BIVAD</Point>
       <Point>LIKVA</Point>
       <Point>GOGUL</Point>
@@ -109,32 +102,45 @@
       <Point>ADKUP</Point>
       <Point>TARIR</Point>
       <Point>MALYC</Point>
+      <Point>REKEK</Point>
       <Point>RAXON</Point>
       <Point>RUXAR</Point>
+      <Point>RISKI</Point>
       <Point>IKOVA</Point>
       <Point>IBELI</Point>
       <Point>IGAMA</Point>
       <Point>IDOPI</Point>
       <Point>IBAKO</Point>
       <Point>IGENO</Point>
+      <Point>VORSY</Point>
       <Point>VALSA</Point>
       <Point>VEKRO</Point>
+      <Point>VETAL</Point>
       <Point>VAPLU</Point>
+      <Point>TASOV</Point>
       <Point>NIRUX</Point>
       <Point>SAGUP</Point>
+      <Point>TEBED</Point>
       <Point>NOLEB</Point>
       <Point>SUGOV</Point>
+      <Point>KEVOL</Point>
       <Point>KABLU</Point>
       <Point>KILIL</Point>
       <Point>OLKID</Point>
+      <Point>VIBOX</Point>
       <Point>VALMI</Point>
       <Point>VELDA</Point>
+      <Point>VEXUS</Point>
       <Point>VARGO</Point>
       <Point>VISIT</Point>
+      <Point>ARIVA</Point>
       <Point>MIDEM</Point>
       <Point>NISUD</Point>
+      <Point>MINIT</Point>
       <Point>NONAS</Point>
+      <Point>KAMVO</Point>
       <Point>TONED</Point>
+      <Point>MANVU</Point>
       <Point>ESGAN</Point>
       <Point>REPAS</Point>
       <Point>AKARI</Point>
@@ -142,35 +148,46 @@
       <Point>MAKOM</Point>
       <Point>IBUKI</Point>
       <Point>EGOVA</Point>
+      <Point>DUMEK</Point>
       <Point>AKOPO</Point>
       <Point>TURVA</Point>
       <Point>ATOPU</Point>
+      <Point>FITYO</Point>
       <Point>ESNAD</Point>
       <Point>RAXIP</Point>
+      <Point>IKONU</Point>
       <Point>GUSED</Point>
+      <Point>IDIKA</Point>
       <Point>KAPTU</Point>
       <Point>TAVOR</Point>
       <Point>TUPRO</Point>
+      <Point>LIBKU</Point>
       <Point>PIPIL</Point>
       <Point>SOVGO</Point>
       <Point>KASDA</Point>
       <Point>KULIA</Point>
+      <Point>NODIL</Point>
       <Point>MD405</Point>
       <Point>NOGES</Point>
       <Point>NUBSI</Point>
+      <Point>NISAK</Point>
       <Point>MD406</Point>
       <Point>NITOR</Point>
       <Point>IMN02</Point>
       <Point>IBULO</Point>
       <Point>ISBON</Point>
+      <Point>IMN20</Point>
       <Point>IKAMI</Point>
       <Point>BELBO</Point>
       <Point>BAMBI</Point>
       <Point>BATOP</Point>
       <Point>BOKAL</Point>
       <Point>NOMIS</Point>
+      <Point>ARITI</Point>
+      <Point>GUMTI</Point>
       <Point>GITUL</Point>
       <Point>GODOL</Point>
+      <Point>GOBAN</Point>
       <Point>GIVIX</Point>
       <Point>GULEM</Point>
       <Point>UXINO</Point>
@@ -180,9 +197,11 @@
       <Point>UDUMA</Point>
       <Point>MORNI</Point>
       <Point>MOSMA</Point>
+      <Point>TO403</Point>
       <Point>OBLEK</Point>
       <Point>ODODO</Point>
       <Point>OREVA</Point>
+      <Point>TO404</Point>
       <Point>OKATA</Point>
       <Point>OLDIS</Point>
       <Point>OSRAN</Point>
@@ -192,8 +211,10 @@
       <Point>MANAX</Point>
       <Point>MEREV</Point>
       <Point>MUSIL</Point>
+      <Point>REVKO</Point>
       <Point>RULOM</Point>
       <Point>RUTIX</Point>
+      <Point>REVRI</Point>
       <Point>RITVA</Point>
       <Point>APEKO</Point>
       <Point>URKAP</Point>
@@ -208,6 +229,7 @@
       <Point>PK401</Point>
       <Point>PY405</Point>
       <Point>RG401</Point>
+      <Point>PEXIS</Point>
       <Point>RG407</Point>
       <Point>TF762</Point>
       <Point>TF982</Point>
@@ -275,44 +297,13 @@
       <Point>TAMEV</Point>
       <Point>LURGA</Point>
       <Point>DORNI</Point>
-      <Point>SEKDA</Point>
-      <Point>AVNOX</Point>
-      <Point>ORION</Point>
-      <Point>EKVUK</Point>
       <Point>DOXUS</Point>
       <Point>IBIMA</Point>
       <Point>MOANA</Point>
-      <Point>REKEK</Point>
-      <Point>RISKI</Point>
-      <Point>VORSY</Point>
-      <Point>VETAL</Point>
-      <Point>TASOV</Point>
-      <Point>TEBED</Point>
-      <Point>KEVOL</Point>
-      <Point>VIBOX</Point>
-      <Point>VEXUS</Point>
-      <Point>ARIVA</Point>
-      <Point>MINIT</Point>
-      <Point>KAMVO</Point>
-      <Point>MANVU</Point>
-      <Point>DUMEK</Point>
       <Point>MAGIX</Point>
-      <Point>FITYO</Point>
-      <Point>IKONU</Point>
-      <Point>IDIKA</Point>
       <Point>DADAX</Point>
-      <Point>LIBKU</Point>
       <Point>ROBMU</Point>
-      <Point>NODIL</Point>
-      <Point>NISAK</Point>
-      <Point>IMN20</Point>
-      <Point>ARITI</Point>
-      <Point>GUMTI</Point>
-      <Point>GOBAN</Point>
-      <Point>TO403</Point>
-      <Point>TO404</Point>
-      <Point>REVKO</Point>
-      <Point>REVRI</Point>
+      <Point>TE401</Point>
     </Label>
     <!--Fix Symbols-->
     <Symbol Type="HollowTriangle">
@@ -353,7 +344,6 @@
       <Point>BELTI</Point>
       <Point>MTB11</Point>
       <Point>BIDOP</Point>
-      <Point>TE401</Point>
       <Point>TE403</Point>
       <Point>FTG27</Point>
       <Point>MTH07</Point>
@@ -400,15 +390,19 @@
       <Point>LEMAS</Point>
       <Point>BETLI</Point>
       <Point>OLPER</Point>
+      <Point>SEKDA</Point>
       <Point>ELDIL</Point>
       <Point>PILUR</Point>
+      <Point>AVNOX</Point>
       <Point>UPDIG</Point>
       <Point>VIDEB</Point>
+      <Point>ORION</Point>
       <Point>ARIES</Point>
       <Point>VIRGO</Point>
       <Point>POSUS</Point>
       <Point>GUVOS</Point>
       <Point>SUNBA</Point>
+      <Point>EKVUK</Point>
       <Point>BIVAD</Point>
       <Point>LIKVA</Point>
       <Point>GOGUL</Point>
@@ -440,32 +434,45 @@
       <Point>ADKUP</Point>
       <Point>TARIR</Point>
       <Point>MALYC</Point>
+      <Point>REKEK</Point>
       <Point>RAXON</Point>
       <Point>RUXAR</Point>
+      <Point>RISKI</Point>
       <Point>IKOVA</Point>
       <Point>IBELI</Point>
       <Point>IGAMA</Point>
       <Point>IDOPI</Point>
       <Point>IBAKO</Point>
       <Point>IGENO</Point>
+      <Point>VORSY</Point>
       <Point>VALSA</Point>
       <Point>VEKRO</Point>
+      <Point>VETAL</Point>
       <Point>VAPLU</Point>
+      <Point>TASOV</Point>
       <Point>NIRUX</Point>
       <Point>SAGUP</Point>
+      <Point>TEBED</Point>
       <Point>NOLEB</Point>
       <Point>SUGOV</Point>
+      <Point>KEVOL</Point>
       <Point>KABLU</Point>
       <Point>KILIL</Point>
       <Point>OLKID</Point>
+      <Point>VIBOX</Point>
       <Point>VALMI</Point>
       <Point>VELDA</Point>
+      <Point>VEXUS</Point>
       <Point>VARGO</Point>
       <Point>VISIT</Point>
+      <Point>ARIVA</Point>
       <Point>MIDEM</Point>
       <Point>NISUD</Point>
+      <Point>MINIT</Point>
       <Point>NONAS</Point>
+      <Point>KAMVO</Point>
       <Point>TONED</Point>
+      <Point>MANVU</Point>
       <Point>ESGAN</Point>
       <Point>REPAS</Point>
       <Point>AKARI</Point>
@@ -473,35 +480,46 @@
       <Point>MAKOM</Point>
       <Point>IBUKI</Point>
       <Point>EGOVA</Point>
+      <Point>DUMEK</Point>
       <Point>AKOPO</Point>
       <Point>TURVA</Point>
       <Point>ATOPU</Point>
+      <Point>FITYO</Point>
       <Point>ESNAD</Point>
       <Point>RAXIP</Point>
+      <Point>IKONU</Point>
       <Point>GUSED</Point>
+      <Point>IDIKA</Point>
       <Point>KAPTU</Point>
       <Point>TAVOR</Point>
       <Point>TUPRO</Point>
+      <Point>LIBKU</Point>
       <Point>PIPIL</Point>
       <Point>SOVGO</Point>
       <Point>KASDA</Point>
       <Point>KULIA</Point>
+      <Point>NODIL</Point>
       <Point>MD405</Point>
       <Point>NOGES</Point>
       <Point>NUBSI</Point>
+      <Point>NISAK</Point>
       <Point>MD406</Point>
       <Point>NITOR</Point>
       <Point>IMN02</Point>
       <Point>IBULO</Point>
       <Point>ISBON</Point>
+      <Point>IMN20</Point>
       <Point>IKAMI</Point>
       <Point>BELBO</Point>
       <Point>BAMBI</Point>
       <Point>BATOP</Point>
       <Point>BOKAL</Point>
       <Point>NOMIS</Point>
+      <Point>ARITI</Point>
+      <Point>GUMTI</Point>
       <Point>GITUL</Point>
       <Point>GODOL</Point>
+      <Point>GOBAN</Point>
       <Point>GIVIX</Point>
       <Point>GULEM</Point>
       <Point>UXINO</Point>
@@ -511,9 +529,11 @@
       <Point>UDUMA</Point>
       <Point>MORNI</Point>
       <Point>MOSMA</Point>
+      <Point>TO403</Point>
       <Point>OBLEK</Point>
       <Point>ODODO</Point>
       <Point>OREVA</Point>
+      <Point>TO404</Point>
       <Point>OKATA</Point>
       <Point>OLDIS</Point>
       <Point>OSRAN</Point>
@@ -523,8 +543,10 @@
       <Point>MANAX</Point>
       <Point>MEREV</Point>
       <Point>MUSIL</Point>
+      <Point>REVKO</Point>
       <Point>RULOM</Point>
       <Point>RUTIX</Point>
+      <Point>REVRI</Point>
       <Point>RITVA</Point>
       <Point>APEKO</Point>
       <Point>URKAP</Point>
@@ -542,6 +564,7 @@
       <Point>PK401</Point>
       <Point>PY405</Point>
       <Point>RG401</Point>
+      <Point>PEXIS</Point>
       <Point>RG407</Point>
       <Point>TF762</Point>
       <Point>TF982</Point>
@@ -612,44 +635,13 @@
       <Point>TAMEV</Point>
       <Point>LURGA</Point>
       <Point>DORNI</Point>
-      <Point>SEKDA</Point>
-      <Point>AVNOX</Point>
-      <Point>ORION</Point>
-      <Point>EKVUK</Point>
       <Point>DOXUS</Point>
       <Point>IBIMA</Point>
       <Point>MOANA</Point>
-      <Point>REKEK</Point>
-      <Point>RISKI</Point>
-      <Point>VORSY</Point>
-      <Point>VETAL</Point>
-      <Point>TASOV</Point>
-      <Point>TEBED</Point>
-      <Point>KEVOL</Point>
-      <Point>VIBOX</Point>
-      <Point>VEXUS</Point>
-      <Point>ARIVA</Point>
-      <Point>MINIT</Point>
-      <Point>KAMVO</Point>
-      <Point>MANVU</Point>
-      <Point>DUMEK</Point>
       <Point>MAGIX</Point>
-      <Point>FITYO</Point>
-      <Point>IKONU</Point>
-      <Point>IDIKA</Point>
       <Point>DADAX</Point>
-      <Point>LIBKU</Point>
       <Point>ROBMU</Point>
-      <Point>NODIL</Point>
-      <Point>NISAK</Point>
-      <Point>IMN20</Point>
-      <Point>ARITI</Point>
-      <Point>GUMTI</Point>
-      <Point>GOBAN</Point>
-      <Point>TO403</Point>
-      <Point>TO404</Point>
-      <Point>REVKO</Point>
-      <Point>REVRI</Point>
+      <Point>TE401</Point>
     </Symbol>
     <Line Pattern="Solid">TUMPI/MG934/-215331.740-1575433.660</Line>
     <Line Pattern="Solid">MANOM/TUMPI</Line>
@@ -676,10 +668,11 @@
     <Line Pattern="Solid">OPUNA/RG401/RG403/-211209.299-1594856.549</Line>
     <Line Pattern="Solid">RAKIA/OPUNA</Line>
     <Line Pattern="Solid">TOKEA/OPUNA</Line>
-    <Line Pattern="Solid">RG401/-211209.299-1594856.549</Line>
-    <Line Pattern="Solid">ANGAI/RG407/-211209.310-1594743.609</Line>
+    <Line Pattern="Solid">ANGAI/PEXIS/-211209.310-1594743.609</Line>
     <Line Pattern="Solid">MOAKE/ANGAI</Line>
     <Line Pattern="Solid">MURIA/ANGAI</Line>
+    <Line Pattern="Solid">RG401/-211209.299-1594856.549</Line>
+    <Line Pattern="Solid">ANGAI/RG407/-211209.310-1594743.609</Line>
     <Line Pattern="Solid">LURGA/TF762/-211404.049-1750939.251</Line>
     <Line Pattern="Solid">KILEK/LURGA</Line>
     <Line Pattern="Solid">LEMAS/LURGA</Line>

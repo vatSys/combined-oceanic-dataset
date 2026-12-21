@@ -43,6 +43,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>REVKO</Point>
       <Point>RULOM</Point>
       <Point>RUTIX</Point>
     </Symbol>
@@ -51,18 +52,16 @@
       <Point>FTR07</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>REVKO</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">REVKO/FTR07/MTR07/-164324.949-1512820.291</Line>
     <Line Pattern="Solid">RULOM/TR410/RUTIX/REVKO</Line>
   </Map>
   <Map Type="System2" Name="07 RNP Labels" Priority="1" Center="-16.723597-151.472303" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>REVKO</Point>
       <Point>RULOM</Point>
       <Point>RUTIX</Point>
       <Point>FTR07</Point>
-      <Point>REVKO</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="25 SIDs" Priority="1" CustomColourName="ProcDep" Center="-16.723597-151.472303">
@@ -110,6 +109,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>REVRI</Point>
       <Point>RULOM</Point>
     </Symbol>
     <!--FAF Symbols-->
@@ -117,17 +117,15 @@
       <Point>FTR25</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>REVRI</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">REVRI/FTR25/MTR25/-164320.150-1512733.829</Line>
     <Line Pattern="Solid">RULOM/REDOK/RIBRA/REVRI</Line>
   </Map>
   <Map Type="System2" Name="25 RNP Labels" Priority="1" Center="-16.722264-151.459397" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>REVRI</Point>
       <Point>RULOM</Point>
       <Point>FTR25</Point>
-      <Point>REVRI</Point>
     </Label>
   </Map>
 </Maps>

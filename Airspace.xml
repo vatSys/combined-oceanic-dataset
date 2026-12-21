@@ -36,9 +36,9 @@
       </Runway>
       <Runway Name="26" DataRunway="26">
         <SID Name="ATSO1Q" />
-        <STAR Name="KARS1B" ApproachName="RNP-ARY" />
-        <STAR Name="NOLA1B" ApproachName="RNP-ARY" />
-        <STAR Name="SAKA1B" ApproachName="RNP-ARY" />
+        <STAR Name="KARS1B" ApproachName="RNPY" />
+        <STAR Name="NOLA1B" ApproachName="RNPY" />
+        <STAR Name="SAKA1B" ApproachName="RNPY" />
       </Runway>
     </Airport>
     <Airport Name="NFTF">
@@ -158,7 +158,7 @@
         <SID Name="VAIT4E" />
         <STAR Name="AROB4K" ApproachName="RNP" />
         <STAR Name="AROB3V" />
-        <STAR Name="ASOK4K" />
+        <STAR Name="ASOK4K" ApproachName="RNP" />
         <STAR Name="ASOK3V" />
         <STAR Name="IDUT3V" />
       </Runway>
@@ -8614,7 +8614,7 @@ CH VOR
       <Route Runway="04">AROBA/KARNO/OVINI</Route>
     </STAR>
     <STAR Name="ASOK4K" Airport="NTAA" Runways="04">
-      <Route Runway="04">KARNO/TAF VOR/TAVIS/ASOKI</Route>
+      <Route Runway="04">ASOKI/TAVIS/TAF VOR/KARNO</Route>
     </STAR>
     <STAR Name="ASOK3M" Airport="NTAA" Runways="22">
       <Route Runway="22">ASOKI/TAVIS/MOANA</Route>
@@ -8777,15 +8777,15 @@ CH VOR
       <Route Runway="07">WABAB/HERUG/ZWD VOR</Route>
       <Route Runway="25">WABAB/HERUG/ZWD VOR</Route>
     </STAR>
+    <Approach Name="RNPY" Airport="NCRG" Runway="26">
+      <Transition Name="MOAKE">MOAKE</Transition>
+      <Transition Name="MURIA">MURIA</Transition>
+      <Route>ANGAI/PEXIS/-211209.310-1594743.609</Route>
+    </Approach>
     <Approach Name="RNP-ARW" Airport="NCRG" Runway="08">
       <Transition Name="RAKIA">RAKIA</Transition>
       <Transition Name="TOKEA">TOKEA</Transition>
       <Route>OPUNA/ADLIS/-211209.299-1594856.549</Route>
-    </Approach>
-    <Approach Name="RNP-ARY" Airport="NCRG" Runway="26">
-      <Transition Name="MOAKE">MOAKE</Transition>
-      <Transition Name="MURIA">MURIA</Transition>
-      <Route>ANGAI/PEXIS/-211209.310-1594743.609</Route>
     </Approach>
     <Approach Name="RNP" Airport="NFTF" Runway="11">
       <Transition Name="KILEK">KILEK</Transition>

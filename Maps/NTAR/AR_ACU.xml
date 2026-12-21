@@ -8,6 +8,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>REKEK</Point>
       <Point>RAXON</Point>
       <Point>RUXAR</Point>
     </Symbol>
@@ -16,19 +17,17 @@
       <Point>AR401</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>REKEK</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">REKEK/AR401/AR403/-222553.951-1512201.448</Line>
     <Line Pattern="Solid">RAXON/REKEK</Line>
     <Line Pattern="Solid">RUXAR/AR405/RAXON</Line>
   </Map>
   <Map Type="System2" Name="09 RNP Labels" Priority="1" Center="-22.431653-151.367069" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>REKEK</Point>
       <Point>RAXON</Point>
       <Point>RUXAR</Point>
       <Point>AR401</Point>
-      <Point>REKEK</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="27 RNP" Priority="1" Center="-22.435542-151.354119" CustomColourName="ProcArr">
@@ -40,6 +39,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>RISKI</Point>
       <Point>RUXAR</Point>
     </Symbol>
     <!--FAF Symbols-->
@@ -47,17 +47,15 @@
       <Point>AR402</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>RISKI</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">RISKI/AR402/AR404/-222607.951-1512114.828</Line>
     <Line Pattern="Solid">RUXAR/AR406/AR408/RISKI</Line>
   </Map>
   <Map Type="System2" Name="27 RNP Labels" Priority="1" Center="-22.435542-151.354119" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>RISKI</Point>
       <Point>RUXAR</Point>
       <Point>AR402</Point>
-      <Point>RISKI</Point>
     </Label>
   </Map>
 </Maps>

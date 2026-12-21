@@ -8,6 +8,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>VORSY</Point>
       <Point>VALSA</Point>
       <Point>VEKRO</Point>
     </Symbol>
@@ -16,19 +17,17 @@
       <Point>AV401</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>VORSY</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">VORSY/AV401/-235313.841-1474006.380</Line>
     <Line Pattern="Solid">VALSA/AV405/AV407/VORSY</Line>
     <Line Pattern="Solid">VEKRO/VORSY</Line>
   </Map>
   <Map Type="System2" Name="06 RNP Labels" Priority="1" Center="-23.887178-147.668439" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>VORSY</Point>
       <Point>VALSA</Point>
       <Point>VEKRO</Point>
       <Point>AV401</Point>
-      <Point>VORSY</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="24 RNP" Priority="1" Center="-23.883411-147.655314" CustomColourName="ProcArr">
@@ -39,6 +38,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>VETAL</Point>
       <Point>VALSA</Point>
       <Point>VAPLU</Point>
     </Symbol>
@@ -47,19 +47,17 @@
       <Point>AV402</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>VETAL</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">VETAL/AV402/-235300.280-1473919.130</Line>
     <Line Pattern="Solid">VALSA/AV406/AV408/VETAL</Line>
     <Line Pattern="Solid">VAPLU/VETAL</Line>
   </Map>
   <Map Type="System2" Name="24 RNP Labels" Priority="1" Center="-23.883411-147.655314" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>VETAL</Point>
       <Point>VALSA</Point>
       <Point>VAPLU</Point>
       <Point>AV402</Point>
-      <Point>VETAL</Point>
     </Label>
   </Map>
 </Maps>

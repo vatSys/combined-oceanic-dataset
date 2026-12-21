@@ -5,6 +5,7 @@
     <Symbol Type="HollowTriangle" />
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>TASOV</Point>
       <Point>NIRUX</Point>
       <Point>SAGUP</Point>
     </Symbol>
@@ -13,19 +14,17 @@
       <Point>FGB07</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>TASOV</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">TASOV/FGB07/-154913.490-1405332.662</Line>
     <Line Pattern="Solid">NIRUX/TASOV</Line>
     <Line Pattern="Solid">SAGUP/TASOV</Line>
   </Map>
   <Map Type="System2" Name="07 RNP Labels" Priority="1" Center="-15.820414-140.892406" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>TASOV</Point>
       <Point>NIRUX</Point>
       <Point>SAGUP</Point>
       <Point>FGB07</Point>
-      <Point>TASOV</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="25 RNP" Priority="1" Center="-15.819622-140.882636" CustomColourName="ProcArr">
@@ -33,6 +32,7 @@
     <Symbol Type="HollowTriangle" />
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>TEBED</Point>
       <Point>NOLEB</Point>
       <Point>SUGOV</Point>
     </Symbol>
@@ -41,19 +41,17 @@
       <Point>FGB25</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>TEBED</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">TEBED/FGB25/-154910.639-1405257.490</Line>
     <Line Pattern="Solid">NOLEB/TEBED</Line>
     <Line Pattern="Solid">SUGOV/TEBED</Line>
   </Map>
   <Map Type="System2" Name="25 RNP Labels" Priority="1" Center="-15.819622-140.882636" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>TEBED</Point>
       <Point>NOLEB</Point>
       <Point>SUGOV</Point>
       <Point>FGB25</Point>
-      <Point>TEBED</Point>
     </Label>
   </Map>
 </Maps>
