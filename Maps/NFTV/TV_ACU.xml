@@ -5,6 +5,7 @@
     <Symbol Type="HollowTriangle" />
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>EKVUK</Point>
       <Point>BIVAD</Point>
       <Point>LIKVA</Point>
     </Symbol>
@@ -13,19 +14,17 @@
       <Point>TV843</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>EKVUK</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">EKVUK/TV843/-183506.601-1735758.028</Line>
     <Line Pattern="Solid">BIVAD/EKVUK/EKVUK</Line>
     <Line Pattern="Solid">LIKVA/EKVUK</Line>
   </Map>
   <Map Type="System2" Name="08 RNP Labels" Priority="1" Center="-18.585167-173.966119" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>EKVUK</Point>
       <Point>BIVAD</Point>
       <Point>LIKVA</Point>
       <Point>TV843</Point>
-      <Point>EKVUK</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="26 RNP" Priority="1" Center="-18.586042-173.957678" CustomColourName="ProcArr">

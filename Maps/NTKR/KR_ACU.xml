@@ -8,6 +8,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>IDIKA</Point>
       <Point>KAPTU</Point>
       <Point>TAVOR</Point>
       <Point>TUPRO</Point>
@@ -19,7 +20,6 @@
     </Symbol>
     <!--IF Symbols-->
     <Symbol Type="SolidTriangle">
-      <Point>IDIKA</Point>
       <Point>DADAX</Point>
     </Symbol>
     <Line Pattern="Solid">IDIKA/FKR07/-142722.331-1450145.840</Line>
@@ -30,12 +30,12 @@
   </Map>
   <Map Type="System2" Name="07 RNP Labels" Priority="1" Center="-14.456203-145.029400" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>IDIKA</Point>
       <Point>KAPTU</Point>
       <Point>TAVOR</Point>
       <Point>TUPRO</Point>
       <Point>FKR07</Point>
       <Point>FKR25</Point>
-      <Point>IDIKA</Point>
       <Point>DADAX</Point>
     </Label>
   </Map>

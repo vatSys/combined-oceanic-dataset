@@ -7,6 +7,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>KEVOL</Point>
       <Point>KABLU</Point>
       <Point>KILIL</Point>
       <Point>OLKID</Point>
@@ -16,9 +17,7 @@
       <Point>GC401</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>KEVOL</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">KEVOL/GC401/-150716.360-1481413.160</Line>
     <Line Pattern="Solid">KABLU/KEVOL</Line>
     <Line Pattern="Solid">KILIL/KEVOL</Line>
@@ -26,11 +25,11 @@
   </Map>
   <Map Type="System2" Name="06 RNP Labels" Priority="1" Center="-15.121211-148.236989" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>KEVOL</Point>
       <Point>KABLU</Point>
       <Point>KILIL</Point>
       <Point>OLKID</Point>
       <Point>GC401</Point>
-      <Point>KEVOL</Point>
     </Label>
   </Map>
 </Maps>

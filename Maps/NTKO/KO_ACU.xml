@@ -7,6 +7,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>FITYO</Point>
       <Point>ESNAD</Point>
       <Point>RAXIP</Point>
     </Symbol>
@@ -15,19 +16,17 @@
       <Point>FKO16</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>FITYO</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">FITYO/FKO16/-160242.119-1422837.672</Line>
     <Line Pattern="Solid">ESNAD/FITYO</Line>
     <Line Pattern="Solid">RAXIP/KO410/ESNAD</Line>
   </Map>
   <Map Type="System2" Name="16 RNP Labels" Priority="1" Center="-16.045033-142.477131" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>FITYO</Point>
       <Point>ESNAD</Point>
       <Point>RAXIP</Point>
       <Point>FKO16</Point>
-      <Point>FITYO</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="34 RNP" Priority="1" Center="-16.055647-142.476061" CustomColourName="ProcArr">
@@ -37,6 +36,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>IKONU</Point>
       <Point>GUSED</Point>
       <Point>RAXIP</Point>
     </Symbol>
@@ -45,19 +45,17 @@
       <Point>FKO34</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>IKONU</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">IKONU/FKO34/-160320.329-1422833.820</Line>
     <Line Pattern="Solid">GUSED/IKONU</Line>
     <Line Pattern="Solid">RAXIP/KO420/GUSED</Line>
   </Map>
   <Map Type="System2" Name="34 RNP Labels" Priority="1" Center="-16.055647-142.476061" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>IKONU</Point>
       <Point>GUSED</Point>
       <Point>RAXIP</Point>
       <Point>FKO34</Point>
-      <Point>IKONU</Point>
     </Label>
   </Map>
 </Maps>
