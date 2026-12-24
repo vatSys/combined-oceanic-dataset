@@ -8,6 +8,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>DUMEK</Point>
       <Point>AKOPO</Point>
       <Point>TURVA</Point>
       <Point>ATOPU</Point>
@@ -19,7 +20,6 @@
     </Symbol>
     <!--IF Symbols-->
     <Symbol Type="SolidTriangle">
-      <Point>DUMEK</Point>
       <Point>MAGIX</Point>
     </Symbol>
     <Line Pattern="Solid">DUMEK/FGY18/-204649.300-1383401.369</Line>
@@ -31,12 +31,12 @@
   </Map>
   <Map Type="System2" Name="18 RNP Labels" Priority="1" Center="-20.780361-138.567047" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>DUMEK</Point>
       <Point>AKOPO</Point>
       <Point>TURVA</Point>
       <Point>ATOPU</Point>
       <Point>FGY18</Point>
       <Point>FGY36</Point>
-      <Point>DUMEK</Point>
       <Point>MAGIX</Point>
     </Label>
   </Map>

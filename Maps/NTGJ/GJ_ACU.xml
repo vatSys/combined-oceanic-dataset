@@ -5,6 +5,7 @@
     <Symbol Type="HollowTriangle" />
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>KAMVO</Point>
       <Point>TONED</Point>
     </Symbol>
     <!--FAF Symbols-->
@@ -12,17 +13,15 @@
       <Point>FGJ12</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>KAMVO</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">KAMVO/FGJ12/-230429.320-1345343.508</Line>
     <Line Pattern="Solid">TONED/KAMVO</Line>
   </Map>
   <Map Type="System2" Name="12 RNP Labels" Priority="1" Center="-23.074811-134.895419" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>KAMVO</Point>
       <Point>TONED</Point>
       <Point>FGJ12</Point>
-      <Point>KAMVO</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="30 RNP" Priority="1" Center="-23.086222-134.883739" CustomColourName="ProcArr">
@@ -32,6 +31,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>MANVU</Point>
       <Point>ESGAN</Point>
       <Point>REPAS</Point>
     </Symbol>
@@ -40,19 +40,17 @@
       <Point>FGJ30</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>MANVU</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">MANVU/FGJ30/-230510.399-1345301.460</Line>
     <Line Pattern="Solid">ESGAN/MANVU</Line>
     <Line Pattern="Solid">REPAS/GJ420/ESGAN</Line>
   </Map>
   <Map Type="System2" Name="30 RNP Labels" Priority="1" Center="-23.086222-134.883739" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>MANVU</Point>
       <Point>ESGAN</Point>
       <Point>REPAS</Point>
       <Point>FGJ30</Point>
-      <Point>MANVU</Point>
     </Label>
   </Map>
 </Maps>

@@ -7,6 +7,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>ORION</Point>
       <Point>ARIES</Point>
       <Point>VIRGO</Point>
     </Symbol>
@@ -15,19 +16,17 @@
       <Point>FF303</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>ORION</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">ORION/FF303/MA303/-153414.160-1753805.752</Line>
     <Line Pattern="Solid">ARIES/ORION</Line>
     <Line Pattern="Solid">VIRGO/ORION</Line>
   </Map>
   <Map Type="System2" Name="08 RNP Labels" Priority="1" Center="-15.570600-175.634931" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>ORION</Point>
       <Point>ARIES</Point>
       <Point>VIRGO</Point>
       <Point>FF303</Point>
-      <Point>ORION</Point>
     </Label>
   </Map>
   <Map Type="System2" Name="26 RNP" Priority="1" Center="-15.570608-175.625061" CustomColourName="ProcArr">
@@ -37,6 +36,7 @@
     </Symbol>
     <!--IAF Symbols-->
     <Symbol Type="HollowTriangle">
+      <Point>ORION</Point>
       <Point>ARIES</Point>
       <Point>VIRGO</Point>
     </Symbol>
@@ -45,19 +45,17 @@
       <Point>FF303</Point>
     </Symbol>
     <!--IF Symbols-->
-    <Symbol Type="SolidTriangle">
-      <Point>ORION</Point>
-    </Symbol>
+    <Symbol Type="SolidTriangle" />
     <Line Pattern="Solid">ORION/FF303/MA303/-153414.189-1753730.220</Line>
     <Line Pattern="Solid">ARIES/ORION</Line>
     <Line Pattern="Solid">VIRGO/ORION</Line>
   </Map>
   <Map Type="System2" Name="26 RNP Labels" Priority="1" Center="-15.570608-175.625061" CustomColourName="ProcArr">
     <Label HasLeader="true">
+      <Point>ORION</Point>
       <Point>ARIES</Point>
       <Point>VIRGO</Point>
       <Point>FF303</Point>
-      <Point>ORION</Point>
     </Label>
   </Map>
 </Maps>
